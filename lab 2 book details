@@ -54,13 +54,13 @@
 public class LAB2_book_details{
   public static void main(String[] args){
   
-     System.out.println("NAME : Kruthik D");
-     System.out.println("USN : 1WN25CS115");
+     System.out.println("NAME : Karthik shetty");
+     System.out.println("USN : 1WN25CS106");
      
-    Book b1 = new Book(101, "Python", "Anthony", 2324.56);
-    Book b2 = new Book(102, "Java", "James Gosling", 1899.50);
-    Book b3 = new Book(103, "C Programming", "Dennis Ritchie", 1450.00);
-    Book b4 = new Book(104, "Data Structures", "Seymour Lipschutz", 980.75);
+    Book b1 = new Book(101, "Python programming", "Anthony", 2324.56);
+    Book b2 = new Book(102, "OOPS in Java", "James ", 1899.50);
+    Book b3 = new Book(103, "C Programming", "Dennis", 1450.00);
+    Book b4 = new Book(104, "Data Structures", "Seymour ", 980.75);
     Book b5 = new Book(105, "Database Systems", "Raghu Ramakrishnan", 2100.25);
     
     Book b[]={b1,b2,b3,b4,b5};
