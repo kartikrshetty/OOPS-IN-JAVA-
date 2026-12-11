@@ -22,8 +22,8 @@ public class LAB11_Hospital{
         BufferedReader br = new BufferedReader(
             new InputStreamReader(System.in));
             
-        System.out.println("NAME : Kruthik D");
-        System.out.println("USN : 1WN25CS115");
+        System.out.println("NAME : Karthik shetty");
+        System.out.println("USN : 1WN25CS106");
         
 
         PatientRecord<String, String> p1 =
